@@ -1,5 +1,5 @@
 # Documentation Index (WIP)
->Cloned from docs/
+>Copy of docs/
 
 >Note: This is a documentation for OOP'd floppy. (newfloppy)
 
